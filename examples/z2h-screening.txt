@@ -1,5 +1,5 @@
 ═══════════════════════════════════════════════════════════════════════
-gpartner — example run
+gcosplay — example run
 ═══════════════════════════════════════════════════════════════════════
 APPLICANT: Z2H (Multi-LLM FX AI Analyst Desk)
 FOUNDER:   Solo, Minjae Kim
@@ -184,7 +184,7 @@ KILLER Q5 (the one nobody prepares for):
 NOTES ON THIS RUN
 ═══════════════════════════════════════════════════════════════════════
 
-This is the applicant who built the gpartner skill itself. The skill
+This is the applicant who built the gcosplay skill itself. The skill
 identified six of seven filters as PASS or STRONG — meaning the
 *architecture* is well-positioned for Garry's 2026 worldview. The
 weakness is presentation, not substance.

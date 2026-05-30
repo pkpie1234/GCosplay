@@ -1,5 +1,9 @@
-# gpartner
+# GCosplay
 
+> A Claude Code skill that **cosplays as a YC General Partner**.
+> Reads your application like Garry Tan would, except Garry didn't
+> actually write it — this is fan-fiction with a rubric.
+>
 > **Disclaimer first**: this is not an official Y Combinator tool.
 > This is one founder's attempt to guess how YC partners might triage applications,
 > built by reading [gstack](https://github.com/garrytan/gstack) carefully and then
@@ -17,7 +21,7 @@ application at 2am with one eye on Twitter, the other on cyber psychosis,
 and the read-pile counter at 14,000.
 
 ```
-$ /gpartner my-yc-app.txt
+$ /gcosplay my-yc-app.txt
 
 VERDICT: REJECT
 GARRY-VIBE SCORE: 3/7
@@ -25,10 +29,12 @@ REASON: "Where's the cerebellum? Where's the demo? Why are
          you bragging about $172/yr opex like that's a flex?"
 ```
 
-`gpartner` runs your application through **seven filters built from Garry Tan's
+`gcosplay` runs your application through **seven filters built from Garry Tan's
 actual 2026 X posts** — not the 2014 YC essays everyone else has read.
 
-It's also a play on "GP" (general partner). Yes. We are very funny.
+The name is literal: this skill is **cosplaying** as a partner. It is wearing
+the wig. It is doing the voice. It is not the real thing. Please treat it
+accordingly.
 
 ---
 
@@ -46,7 +52,7 @@ The user this skill was built for noticed something:
 > We can't see that stack. But we can reverse-engineer it from what he
 > tweets, what he builds, and what he repeats on every podcast.
 
-That reverse-engineered stack is `gpartner`.
+That reverse-engineered stack is `gcosplay`.
 
 This is not a serious product. It is a serious **opinion** about Garry Tan's
 2026 worldview, dressed up as a Claude Code skill, with a side of jokes
@@ -81,13 +87,13 @@ Hit 7 → you don't need this skill, please return to building.
 ### As a Claude Code skill
 
 ```bash
-# Drop SKILL.md into ~/.claude/skills/gpartner/
-mkdir -p ~/.claude/skills/gpartner
-curl -fsSL https://raw.githubusercontent.com/<your-handle>/gpartner/main/SKILL.md \
-  -o ~/.claude/skills/gpartner/SKILL.md
+# Drop SKILL.md into ~/.claude/skills/gcosplay/
+mkdir -p ~/.claude/skills/gcosplay
+curl -fsSL https://raw.githubusercontent.com/<your-handle>/gcosplay/main/SKILL.md \
+  -o ~/.claude/skills/gcosplay/SKILL.md
 
 # Then in Claude Code:
-/gpartner path/to/your-yc-application.txt
+/gcosplay path/to/your-yc-application.txt
 ```
 
 ### As a checklist (no Claude)

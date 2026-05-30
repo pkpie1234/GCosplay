@@ -1,7 +1,7 @@
 ---
-name: gpartner
+name: gcosplay
 description: |
-  Fake YC General Partner triage skill. Reads a Y Combinator application
+  Fake YC Partner triage skill — Garry Tan cosplay edition. Reads a Y Combinator application
   the way Garry Tan plausibly reads it in 2026 — through seven filters
   reverse-engineered from his X timeline, gstack, GBrain launch, and
   recent podcasts. Three modes: TRIAGE (8-min cold read), DEEP (predicts
@@ -9,7 +9,7 @@ description: |
   live URL reality). Use when: "screen my YC app", "would Garry like
   this", "partner triage", "read pile mode", "is my pitch in vibes".
 triggers:
-  - "gpartner"
+  - "gcosplay"
   - "screen this application"
   - "would garry like this"
   - "yc triage"
@@ -20,7 +20,7 @@ voice_triggers:
   - "garry vibe check"
 ---
 
-# gpartner — fake-Garry YC triage skill
+# gcosplay — fake-Garry YC triage skill
 
 > Reverse-engineered from Garry Tan's 2026 public worldview.
 > Not affiliated with Y Combinator. Built by one founder, used at your own risk,
@@ -34,7 +34,7 @@ voice_triggers:
 > read pile. Optimize for the **vibes** he tweets about this week, not the
 > rubric YC published in 2014."*
 
-`gpartner` does NOT try to model the 2014 PG essays. Other tools do that.
+`gcosplay` does NOT try to model the 2014 PG essays. Other tools do that.
 This skill specifically models **what Garry repeats on his own timeline in
 the most recent 60 days** — because that's the worldview shaping his current
 read-pile decisions, whether he admits it or not.
