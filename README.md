@@ -115,14 +115,6 @@ Same skill, three moods:
 
 ---
 
-## Example output
-
-See [`examples/z2h-screening.txt`](./examples/z2h-screening.txt) for a real
-application run through all three modes. The applicant is the author of this
-repo. The verdict is: RE-READ, which is one rung below the embarrassment of REJECT.
-
----
-
 ## What this skill is NOT
 
 - ❌ Not endorsed by Y Combinator, Garry Tan, or anyone with a real opinion
